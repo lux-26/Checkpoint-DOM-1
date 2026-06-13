@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="/style/style.css" />
+    <link rel="shortcut icon" href="assets/logo.jpg" type="image/jpg">
+    <title>Shop Online eStore</title>
+  </head>
+  <body>
+    <div class="main">
+      <nav class="navbar">
+        <div class="logo">
+          <img src="/assets/logo.jpg" alt="" />
+        </div>
+        <ul class="menu">
+          <li>Home</li>
+          <li>Products</li>
+          <li>Brands</li>
+          <li>About</li>
+          <li>Contact</li>
+        </ul>
+        <div class="nav-icons">
+          <i class="fas fa-search"></i>
+          <div class="carts">
+            <i class="fas fa-shopping-cart"></i>
+            <span>0</span>
+          </div>
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+
+      <section class="hero">
+
+        <!-- Left-side  -->
+        <div class="hero-left">
+          <h5>Discover the future</h5>
+          <h1>Smart Tech Gadgetes</h1>
+          <p>Upgrade your life with cutting-edge technology. <br>
+            explore the latest <br>
+            in smart devices now.
+          </p>
+          <button class="btn">Browse Now</button>
+        </div>
+
+        <!-- Right side (product) -->
+        <div class="hero-right">
+          <!-- product 1  -->
+          <div class="product">
+            <div class="desc">
+              <img src="/assets/Galaxy Z Fold 4.jpg" alt="Smartphone Galaxy Z Fold7">
+              <h4>Galaxy Z Fold7</h4>
+              <p class="category">Smartphone</p>
+              <p class="color">Color : Phantom Black</p>
+              <p class="price">150000 F</p>
+            </div>
+            <div class="boutton">
+              <i class="fa-solid fa-heart liked"></i>
+              <button type="button" class="btnPlus">+</button>
+              <input type="text" class="quantite" value="0" disabled>
+              <button type="button" class="btnMoins">-</button>
+              <i class="fa-solid fa-trash del"></i>
+            </div>
+            <h6>Total : <span class="total"> </span> FCFA</h6>
+          </div>
+          <!-- product 2  -->
+          <div class="product">
+            <div class="desc">
+              <img src="/assets/Dell Latitude.jpg" alt="Laptop">
+              <h4>MacBook Air M3</h4>
+              <p class="category">Laptop</p>
+              <p class="color">Color : Space Gray</p>
+              <p class="price">600000 F</p>
+            </div>
+            <div class="boutton">
+              <i class="fa-solid fa-heart liked"></i>
+              <button type="button" class="btnPlus">+</button>
+              <input type="text" class="quantite" value="0" disabled>
+              <button type="button" class="btnMoins">-</button>
+              <i class="fa-solid fa-trash del"></i>
+            </div>
+            <h6>Total : <span class="total"> </span> FCFA</h6>
+          </div>
+          <!-- product 3  -->
+          <div class="product">
+            <div class="desc">
+              <img src="/assets/smartwatch.jpg" alt="smartwatch">
+              <h4>Xiaomi Redmi Watch 4</h4>
+              <p class="category">smartwatch</p>
+              <p class="color">Color : Black</p>
+              <p class="price">75000</p>
+            </div>
+            <div class="boutton">
+              <i class="fa-solid fa-heart liked"></i>
+              <button type="button" class="btnPlus">+</button>
+              <input type="text" class="quantite" value="0" disabled>
+              <button type="button" class="btnMoins">-</button>
+              <i class="fa-solid fa-trash del"></i>
+            </div>
+            <h6>Total : <span class="total"> </span> FCFA</h6>
+          </div>
+          
+        </div>
+        <h1>
+          Prix total : <br>
+          <input type="text" class="prixtotal" value="0" disabled /> FCFA
+        </h1>
+        </div>
+      </section>
+    </div>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
